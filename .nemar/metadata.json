@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG Forced Two-Choice Task",
-  "description": "This dataset contains stereoelectroencephalography (sEEG) recordings from patients performing a forced two-choice response task in the epilepsy monitoring unit at Oregon Health & Science University. The data were analyzed in collaboration with the University of Oregon and were used to characterize movement-related oscillations in intracranial recordings. It is organized in BIDS format.",
-  "methods_description": "Stereoelectroencephalography was recorded from patients in an epilepsy monitoring unit while they performed a forced two-choice response task. Data were organized according to the iEEG-BIDS specification using MNE-BIDS.",
+  "description": "This dataset contains stereoelectroencephalography (sEEG) recordings from patients performing a forced two-choice response task in the epilepsy monitoring unit at Oregon Health & Science University. The data were analyzed in collaboration with the University of Oregon and used to characterize movement-related oscillations recorded with intracranial electrodes. The data are organized in BIDS format.",
+  "methods_description": "Stereoelectroencephalography was recorded from patients undergoing clinical monitoring in the epilepsy monitoring unit while they performed a forced two-choice response task.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -21,12 +21,6 @@
     },
     {
       "term": "intracranial EEG"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "sEEG"
     },
     {
       "term": "movement-related oscillations"
@@ -79,7 +73,7 @@
     "ieeg"
   ],
   "sizes": [
-    "14.23 GB (2303 files)"
+    "16.61 GB (2306 files)"
   ],
   "formats": [
     ".H",
@@ -135,5 +129,5 @@
     ".xfm",
     ".yml"
   ],
-  "source_hash": "76c1f4c6f2e0e31894d1a1043122fe4fb4ecf1f07ac4f2b459362af832f36a78"
+  "source_hash": "75d02e3512498dbe51164075469f2f2fee6a3093a62f0fe0a3e1bed95762351e"
 }
